@@ -1,0 +1,124 @@
+@font-face {
+  font-family: 'MatrixFont'; 
+  src: url('font/MLTWNII_.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Fondo general con video */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Courier New', monospace;
+  color: #00ff00;
+  overflow: hidden;
+}
+
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+  object-fit: cover;
+}
+
+/* Header estilo Matrix */
+header {
+  background-color: black;
+  color: #00ff00;
+  padding: 10px;
+  text-align: center;
+  font-family: 'MatrixFont';
+  font-size: 1rem;
+  font-weight: bold;
+  border-bottom: 2px solid #00ff00;
+}
+
+/* Footer estilo Matrix */
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background-color: black;
+  color: #00ff00;
+  text-align: center;
+  padding: 10px;
+  font-size: 0.9em;
+  border-top: 2px solid #00ff00;
+}
+
+/* Contenedor del producto */
+.producto {
+  display: flex;
+  background-color: rgba(0, 0, 0, 0.7);
+  border: 2px solid #00ff00;
+  border-radius: 10px;
+  max-width: 700px;
+  margin: 100px auto;
+  padding: 20px;
+  box-shadow: 0 0 20px #00ff00;
+}
+
+/* Imagen del producto */
+.imagen img {
+  width: 180px;
+  border: 2px solid #00ff00;
+  border-radius: 5px;
+}
+
+/* Detalles del producto */
+.detalle {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.detalle h2 {
+  margin-top: 0;
+  color: #00ff00;
+}
+
+.detalle p {
+  font-size: 0.95em;
+  margin: 10px 0;
+}
+
+.detalle button {
+  background-color: #00ff00;
+  color: black;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+  width: 80px;
+}
+
+.detalle button:hover {
+  background-color: black;
+  color: #00ff00;
+  border: 1px solid #00ff00;
+}
+
+.detalle span {
+  margin-top: 10px;
+  font-size: 0.85em;
+}
+
+/* Enlace en footer */
+footer a {
+  color: #00ff00;
+  text-decoration: underline;
+}
+
+/* Comentarios */
+/*
+- Se usa rgba en el fondo del contenedor para permitir que se vea el video detrás.
+- Los colores imitan el estilo Matrix: verde brillante sobre fondo negro.
+- Se utiliza una tipografía monoespaciada para mantener estética estilo código.
+*/
